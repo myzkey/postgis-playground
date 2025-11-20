@@ -90,6 +90,8 @@ Google Maps上では**明らかにバッファが禁止空域と重なって見�
 
 **バッファ距離選択**: 500m / 1km / 5km / 10km
 
+![PostgreSQL/PostGIS デモ画面](images/postgresql.png)
+
 ### 2. MySQL Spatial デモ (青/オレンジ)
 `http://localhost:3002/mysql-demo`
 
@@ -102,6 +104,8 @@ Google Maps上では**明らかにバッファが禁止空域と重なって見�
 **バッファ距離選択**: 500m / 1km / 5km / 10km
 
 **注意**: UIには「バッファ分析」セクションがありますが、MySQLの制限により実際には機能していません。この問題を確認するためのデモとして残してあります。
+
+![MySQL Spatial デモ画面](images/mysql.png)
 
 ### 3. 3D空間データ分析デモ (紫) 🆕
 `http://localhost:3002/3d-demo`
@@ -126,6 +130,8 @@ Google Maps上では**明らかにバッファが禁止空域と重なって見�
 3. または直接 `http://localhost:3002/3d-demo` にアクセス
 4. ページが左右に分割され、左がPostGIS、右がMySQLの結果を表示
 5. 「建物データ」「飛行経路データ」「衝突検出結果」「3D距離計算比較」がそれぞれテーブルで表示されます
+
+![3D空間データ分析デモ画面](images/3d.png)
 
 ## 📏 距離による精度の違い
 
